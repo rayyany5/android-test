@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.notesbackup'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.notesbackup"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    // Slide says 2.12.0; 2.10.0 is a safe stable version. Change if you want.
+    implementation 'androidx.work:work-runtime:2.10.0'
+}
